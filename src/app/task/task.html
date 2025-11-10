@@ -1,0 +1,12 @@
+<div>
+<h3 [style.color]="isDone ? 'green' : 'red'">{{ taskTitle }}</h3>
+@if (isDone) { 
+    <p> Task completed!</p>
+}
+@else {
+    <p> This task is not done yet!</p>
+}
+<button (click)="markAsDone()">change state</button>
+<button (click)="deletetask()">remove</button>
+</div>
+
